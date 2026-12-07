@@ -1,25 +1,6 @@
-// import Navbar from '../components/Navbar.tsx'
-// export default function Home() {
-//     return (
-//         <>
-//             <Navbar/>
-//             <div className="px-10">
-//                 <h1 className="text-lime-100">Grrapheme to Phoneme Converter</h1>
-//             </div>
-
-//             <div className="flex justify-center items-center text-lime-100 flex-col">
-//                 <input className="mb-2" type="text" name="grapheme" id="grapheme" placeholder="Enter your grapheme here" />
-//                 <button class="px-4 py-2 bg-indigo-600 text-white rounded hover:bg-indigo-700">
-//                 Convert
-//                 </button>
-//                 <textarea readonly rows="4" cols="40">
-//             </div>
-//         </>
-//     )
-// }
-
 import { useState } from 'react'
 import Navbar from '../components/Navbar'
+import {convertG2P} from '../api'
 
 export default function App() {
   const [grapheme, setGrapheme] = useState('')
@@ -38,16 +19,16 @@ export default function App() {
     }
   }
 
-  async function convertG2P(text: string): Promise<string> {
-  const res = await fetch('http://localhost:8000/api/convert', {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ text }),
-  })
-  if (!res.ok) throw new Error('Conversion failed')
-  const data = await res.json()
-  return data.phonemes
-}
+//   async function convertG2P(text: string): Promise<string> {
+//   const res = await fetch('http://localhost:8000/api/convert', {
+//     method: 'POST',
+//     headers: { 'Content-Type': 'application/json' },
+//     body: JSON.stringify({ text }),
+//   })
+//   if (!res.ok) throw new Error('Conversion failed')
+//   const data = await res.json()
+//   return data.phonemes
+// }
 
   const handleCopy = async () => {
     if (!phoneme) return

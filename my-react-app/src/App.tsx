@@ -10,8 +10,6 @@ function App() {
   // const [count, setCount] = useState(0)
 
   return (
-    // <div className="bg-linear-to-br from-slate-900 via-slate-900 to-slate-800 text-white">
-
     <main className="min-h-screen p-4 bg-linear-to-br from-slate-900 via-slate-850 to-slate-800">
       <Router>
       <Routes>
