@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import Navbar from '../components/Navbar'
-import {convertG2P} from '../api'
+import {convertG2P} from '../api.ts'
 
 export default function App() {
   const [grapheme, setGrapheme] = useState('')
