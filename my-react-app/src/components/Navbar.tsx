@@ -1,4 +1,4 @@
-import {HashRouter as Router, Routes, Route} from 'react-router-dom'
+// import {HashRouter as Router, Routes, Route} from 'react-router-dom'
 import {NavLink} from 'react-router-dom'
 
 const links = [

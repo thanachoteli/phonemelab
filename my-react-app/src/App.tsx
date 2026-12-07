@@ -1,4 +1,4 @@
-import { useState } from 'react'
+// import { useState } from 'react'
 import './App.css'
 // import Navbar from './components/Navbar.tsx'
 import {BrowserRouter as Router, Routes, Route} from 'react-router-dom'
@@ -7,7 +7,7 @@ import About from './pages/about.tsx'
 
 
 function App() {
-  const [count, setCount] = useState(0)
+  // const [count, setCount] = useState(0)
 
   return (
     // <div className="bg-linear-to-br from-slate-900 via-slate-900 to-slate-800 text-white">

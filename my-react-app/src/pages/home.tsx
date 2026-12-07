@@ -21,11 +21,6 @@
 import { useState } from 'react'
 import Navbar from '../components/Navbar'
 
-// Replace this with your real g2p logic or API call
-async function convertG2P(text: string): Promise<string> {
-  return text
-}
-
 export default function App() {
   const [grapheme, setGrapheme] = useState('')
   const [phoneme, setPhoneme] = useState('')
