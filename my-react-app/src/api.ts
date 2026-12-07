@@ -1,4 +1,4 @@
-const API_URL = import.meta.env.VITE_API_URL ?? 'http://localhost:8000'
+const API_URL = import.meta.env.RENDER_API ?? 'http://localhost:8000'
 
 export async function convertG2P(text: string): Promise<string> {
   const res = await fetch(`${API_URL}/api/convert`, {
