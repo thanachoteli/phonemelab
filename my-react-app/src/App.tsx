@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import './App.css'
-import Navbar from './components/Navbar.tsx'
+// import Navbar from './components/Navbar.tsx'
 import {BrowserRouter as Router, Routes, Route} from 'react-router-dom'
 import Home from './pages/home.tsx'
 import About from './pages/about.tsx'
@@ -26,8 +26,8 @@ function App() {
 
 export default App
 
-function Profile() {
-  return (
-    <img src={profileImg} alt="My Image" />
-  )
-}
+// function Profile() {
+//   return (
+//     <img src={profileImg} alt="My Image" />
+//   )
+// }
