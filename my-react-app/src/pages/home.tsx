@@ -50,7 +50,8 @@ export default function App() {
             Type a <span className="underline">word</span> and get its phonetic transcription.
           </p>
           <p className="text-gray-500">
-            Please refer to <span className="font-extrabold">about</span> page for more info about the model
+            Please refer to <span className="font-extrabold">about</span> page for more info about the model. 
+            Note that I used free version of render API so it will take 20 - 30 seconds to convert for the first time.
           </p>
         </div>
 
