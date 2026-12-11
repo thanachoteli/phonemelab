@@ -53,7 +53,7 @@ export default function App() {
             Please refer to <span className="font-extrabold">about</span> page for more info about the model. 
             Note that I used free version of render API so it will take 20 - 30 seconds to convert for the first time.
           </p>
-          <p>
+          <p className="mt-3 text-gray-300">
             Example to try: ไก่ทอด (fried chicken) , ประเทศ (country) , กรุงเทพมหานคร (Bangkok)
           </p>
         </div>
