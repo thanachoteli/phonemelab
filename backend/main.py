@@ -6,6 +6,12 @@ from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 # from pythainlp.tokenize import word_tokenize
+from fastapi import Depends
+from sqlalchemy import text
+from sqlalchemy.orm import Session
+from database import get_db
+
+import auth_routes
 
 from model import (
     AttentionDecoder, BidirectionalEncoder, Seq2SeqG2P,
@@ -61,7 +67,7 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
-
+app.include_router(auth_routes.router)
 
 def predict_word(word: str) -> str:
     unk = state["input_vocab"]["<UNK>"]
@@ -74,6 +80,14 @@ def predict_word(word: str) -> str:
 class ConvertRequest(BaseModel):
     text: str
 
+@app.get("/api/health/db")
+def db_health(db: Session = Depends(get_db)):
+    db.execute(text("SELECT 1"))
+    return {"db": "ok"}
+
+# @app.get("/api/auth/register")
+# def register():
+#     return {"message": "Register endpoint"}
 
 @app.post("/api/convert")
 def convert(req: ConvertRequest):
