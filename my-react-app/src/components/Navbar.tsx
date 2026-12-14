@@ -36,7 +36,7 @@ export default function Navbar() {
                 <span className="text-sm text-gray-400">{user.email}</span>
                 <button
                   onClick={logout}
-                  className="rounded-lg border border-gray-300 px-3 py-1.5 text-sm font-medium text-gray-700 hover:bg-gray-100"
+                  className="rounded-lg border border-gray-300 px-3 py-1.5 text-sm font-medium text-gray-400 hover:bg-red-100"
                 >
                   Log out
                 </button>
