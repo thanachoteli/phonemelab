@@ -3,3 +3,10 @@ torch
 fastapi
 uvicorn[standard]
 huggingface_hub
+sqlalchemy
+psycopg[binary]
+alembic
+pydantic-settings
+pydantic[email]
+pwdlib[argon2]
+pyjwt
